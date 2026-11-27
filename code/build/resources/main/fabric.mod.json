@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "soundradar",
+  "version": "1.5",
+  "name": "SoundRadar",
+  "description": "Visual radar for spatial sounds.",
+  "authors": [
+    "TueftelTyp"
+  ],
+  "contact": {
+    "homepage": "https://github.com/TueftelTyp/MC_SoundRadar",
+    "issues": "https://github.com/TueftelTyp/MC_SoundRadar/issues",
+    "sources": "https://github.com/TueftelTyp/MC_SoundRadar"
+  },
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.tuefteltyp.soundradar.Radar"
+    ],
+    "modmenu": [
+      "de.tuefteltyp.soundradar.Menu"
+    ]
+  },
+  "mixins": [
+    "soundradar.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  },
+  "icon": "assets/soundradar/icon.png"
+}
