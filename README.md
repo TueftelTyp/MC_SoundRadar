@@ -4,7 +4,7 @@
 
 SoundRadar is a client-side Fabric mod that visualizes surrounding sounds directly on your Minecraft HUD. Inspired by Minecraft's vanilla subtitles, it provides a more intuitive and fully customizable way to locate sound sources in three-dimensional space.
 
-![SoundRadar Preview](IMAGE_URL)
+<img src="/img/radar.gif" width="30%" style="display:block; margin:auto;">
 
 ## Features
 
@@ -19,12 +19,12 @@ SoundRadar is a client-side Fabric mod that visualizes surrounding sounds direct
 - **Multilingual Support** – Available in English and German.
 
 ## Screenshots
-
-![SoundRadar Ingame](IMAGE_URL)
-
-![SoundRadar Settings](IMAGE_URL)
-
-![SoundRadar Sound Filters](IMAGE_URL)
+<div style="display: flex; gap: 10px;">
+  <img src="/img/conf2.png" width="30%" style="display:block; margin:auto;">
+  <img src="/img/conf.png" width="30%" style="display:block; margin:auto;">
+  <img src="/img/mobs.png" width="30%" style="display:block; margin:auto;">
+  <img src="/img/key.png" width="30%" style="display:block; margin:auto;">
+</div>
 
 ## Configuration
 
